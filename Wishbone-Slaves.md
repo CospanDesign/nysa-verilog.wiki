@@ -4,7 +4,7 @@ Slaves that are compatible with Wishbone bus.
 
 * SDB: Self Defined Bus Core: This is essentially a ROM that is usually loaded with the Self Defined Bus created by Nysa scripts.
 * BRAM: An inferred block RAM with a Wishbone Interface.
-* DMA: Direct Memory Access with a Wishbone Interface.
+* [DMA](https://github.com/CospanDesign/nysa-verilog/wiki/Wishbone-DMA): Direct Memory Access with a Wishbone Interface.
 * DMA Reader: Reads data from the DMA usually used to test out the DMA.
 * DMA Writer: Writes data to the DMA usually used to test out the DMA.
 * FPGA NES: FPGA Nintendo Entertainment System core.
