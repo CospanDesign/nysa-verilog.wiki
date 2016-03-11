@@ -4,4 +4,4 @@ Cores related to Wishbone:
 * Host Interface (host_interface): platform specific code used to interface with a custom hardware interface (such as a UART, High Speed FIFO or PCI Express) and translates those commands to the generic master.
 * Interconnect (interconnect): Memory or Peripheral multiplexer between the master and peripheral or memory devices. This allows the one master with a single peripheral and memory bus to communicate with one or more devices.
 * Arbiter (arbiter): Many to one connection. Used to allow multiple masters to control one device.
-* Slave (slave): Wishbone based slaves. These cores contain both generic cores such as camera controllers or SPI hosts as well as the Wishbone slave cores that interface with the Wishbone bus. **This Should be Decoupled!**
+* [Slave](http://github.com/CospanDesign/nysa-verilog/wiki/Wishbone-Slaves) (slave): Wishbone based slaves. These cores contain both generic cores such as camera controllers or SPI hosts as well as the Wishbone slave cores that interface with the Wishbone bus. **This Should be Decoupled!**
