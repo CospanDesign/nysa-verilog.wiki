@@ -1,5 +1,17 @@
 # DMA Controller
 
+Description:
+
+A core used to transfer data between cores without the direct interaction of the master. This enabled very high speed throughput.
+
+The DMA has:
+
+* 8 Instructions
+* 4 Ingress Ports
+* 4 Egress Ports
+
+The following is the description of the low level register and bit definitions. A script has been written to simplify the process and can be found here: [DMA Script](http://github.com/CospanDesign/nysa/blob/master/nysa/host/driver/dma.py)
+
 ## Registers:
 
 * DMA Control Registers
